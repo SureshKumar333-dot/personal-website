@@ -1,8 +1,6 @@
 Suresh K - Portfolio Website
 
-A personal portfolio website showcasing my journey as a Web Designer, Web Developer, and UI/UX Designer. It highlights my education, certifications, projects, and passion for design and development.
-
-![Website Screenshot](link-to-your-screenshot.png) *(Optional: Add a screenshot of your website)*
+A personal portfolio website showcasing my journey as a Web Designer, Web Developer, and UI/UX Designer. It highlights my education, certifications, projects, and passion for design and development
 
 ## ✨ Live Demo
 
